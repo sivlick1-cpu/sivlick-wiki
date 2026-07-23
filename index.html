@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wiki</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            ⚡ Wiki
+        </div>
+
+        <div class="section">
+
+            <div class="section-title collapsible">
+                Minecraft ▼
+            </div>
+
+            <div class="section-items">
+
+                <button onclick="showArticle('ic2')">
+                    IndustrialCraft 2
+                </button>
+
+                <button onclick="showArticle('ae2')">
+                    Applied Energistics 2
+                </button>
+
+                <button onclick="showArticle('create')">
+                    Create
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="section">
+
+            <div class="section-title collapsible">
+                Полезное ▼
+            </div>
+
+            <div class="section-items">
+
+                <button onclick="showArticle('guides')">
+                    Гайды
+                </button>
+
+                <button onclick="showArticle('sites')">
+                    Сайты
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="section">
+
+            <div class="section-title collapsible">
+                Личное ▼
+            </div>
+
+            <div class="section-items">
+
+                <button onclick="showArticle('notes')">
+                    Заметки
+                </button>
+
+                <button onclick="showArticle('projects')">
+                    Проекты
+                </button>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+    <main class="content">
+
+        <div class="hero">
+            <h1 id="title">
+                Добро пожаловать
+            </h1>
+        </div>
+
+        <div class="article">
+            <div id="text">
+                Выберите раздел слева.
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
