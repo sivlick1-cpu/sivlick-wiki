@@ -1,88 +1,56 @@
 const articles = {
 
-ic2:{
-title:"IndustrialCraft 2",
+bee1:{
+title:"Сведущая",
 text:`
-<h2>IndustrialCraft 2</h2>
+<img src="images/bee1.png" class="article-image">
 
-<p>
-Информация по IC2.
-</p>
-
-<ul>
-<li>Энергия EU</li>
-<li>Механизмы</li>
-<li>Автоматизация</li>
-<li>Фермы ресурсов</li>
-</ul>
+<p>3 Сушки</p>
 `
 },
 
-ae2:{
-title:"Applied Energistics 2",
+bee2:{
+title:"Разлагающаяся",
 text:`
-<h2>Applied Energistics 2</h2>
+<img src="images/bee2.png" class="article-image">
 
-<p>
-Информация по МЭ системе.
-</p>
+<p>Пустыня</p>
 `
 },
 
-create:{
-title:"Create",
+bee3:{
+title:"Душевная",
 text:`
-<h2>Create</h2>
+<img src="images/bee3.png" class="article-image">
 
-<p>
-Механизмы и автоматизация.
-</p>
+<p>Ад, 2 Увлажнения</p>
 `
 },
 
-guides:{
-title:"Гайды",
+bee4:{
+title:"Едко-Кислотная",
 text:`
-<h2>Гайды</h2>
+<img src="images/bee4.png" class="article-image">
 
-<p>
-Ваши инструкции.
-</p>
+<p>Джунгли</p>
 `
 },
 
-sites:{
-title:"Полезные сайты",
+bee5:{
+title:"Ядовитая",
 text:`
-<h2>Полезные сайты</h2>
+<img src="images/bee5.png" class="article-image">
 
-<ul>
-<li>GitHub</li>
-<li>YouTube</li>
-<li>Google</li>
-</ul>
+<p>Джунгли</p>
 `
 },
 
-notes:{
-title:"Заметки",
+bee6:{
+title:"Самовластная",
 text:`
-<h2>Заметки</h2>
+<img src="images/bee6.png" class="article-image">
 
-<p>
-Личные заметки.
-</p>
-`
-},
-
-projects:{
-title:"Проекты",
-text:`
-<h2>Проекты</h2>
-
-<p>
-Описание проектов.
-</p>
+<p>Охлаждение</p>
 `
 }
 
@@ -97,31 +65,3 @@ document.getElementById("text").innerHTML =
 articles[id].text;
 
 }
-
-document.querySelectorAll(".collapsible")
-.forEach(item => {
-
-item.addEventListener("click", () => {
-
-const content =
-item.nextElementSibling;
-
-if(content.style.display === "none"){
-
-content.style.display = "block";
-
-item.textContent =
-item.textContent.replace("▶","▼");
-
-}else{
-
-content.style.display = "none";
-
-item.textContent =
-item.textContent.replace("▼","▶");
-
-}
-
-});
-
-});
